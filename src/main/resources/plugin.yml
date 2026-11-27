@@ -1,0 +1,11 @@
+name: StarterKit
+version: '${version}'
+main: starterkit.px.StarterKitPlugin
+api-version: '26.3'
+author: pxotitas
+description: A starter kit, given once per IP.
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:2.4.20
+permissions:
+  starterkit.admin:
+    default: op

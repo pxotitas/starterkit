@@ -1,0 +1,12 @@
+# Given on the first join from an IP. An account that already got the kit
+# won't get it again from a new IP either.
+# Format: MATERIAL amount (amounts above a stack are split into stacks)
+items:
+  - STONE_SWORD 1
+  - STONE_AXE 1
+  - STONE_SHOVEL 1
+  - STONE_HOE 1
+  - IRON_PICKAXE 1
+  - BREAD 96
+
+message: "<gray>Welcome! You got a starter kit.</gray>"
